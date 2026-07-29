@@ -1,0 +1,6 @@
+Name: Charm Yrah Abenojar
+Course & Section: BSDSA 2
+Student Number: 2025--00001
+
+Hellooo! This is my first GitHub repository.
+I am Learning how to use GitHub for version conrol Waw.
